@@ -18805,17 +18805,18 @@
 "pick": "N Colorado +13.5",
 "line": "San Diego -13.5",
 "units": 3.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "W",
+"pl": 2.727,
+"status": "final",
 "time": "4:00 PM",
 "signal": -3.165,
-"final": "",
+"final": "66-78",
 "current": true,
 "away_read": "Overrated so far - BUY (reversion)",
 "home_read": "Underrated so far - FADE (reversion)",
 "bettype": "Spread",
-"locked_at": "2026-11-28T01:00"
+"locked_at": "2026-11-28T01:00",
+"graded_at": "2026-11-28T17:45"
 },
 "cbb|2026-11-28|Tennessee Tech|E Kentucky": {
 "k": "cbb|2026-11-28|Tennessee Tech|E Kentucky",
