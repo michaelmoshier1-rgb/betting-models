@@ -18438,17 +18438,18 @@
 "pick": "Wofford +2.5",
 "line": "Purdue FW -2.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -1.0,
+"status": "final",
 "time": "1:00 PM",
 "signal": -1.123,
-"final": "",
+"final": "87-92",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Fairly priced",
 "bettype": "Spread",
-"locked_at": "2026-11-28T01:00"
+"locked_at": "2026-11-28T01:00",
+"graded_at": "2026-11-28T15:30"
 },
 "cbb|2026-11-28|Lehigh|Pepperdine": {
 "k": "cbb|2026-11-28|Lehigh|Pepperdine",
