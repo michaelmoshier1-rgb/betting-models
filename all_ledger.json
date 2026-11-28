@@ -18860,17 +18860,18 @@
 "pick": "Stony Brook -5.5",
 "line": "Stony Brook -5.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -1.0,
+"status": "final",
 "time": "4:00 PM",
 "signal": 1.185,
-"final": "",
+"final": "69-74",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Fairly priced",
 "bettype": "Spread",
-"locked_at": "2026-11-28T01:00"
+"locked_at": "2026-11-28T01:00",
+"graded_at": "2026-11-28T18:00"
 },
 "cbb|2026-11-28|Weber St|Fullerton": {
 "k": "cbb|2026-11-28|Weber St|Fullerton",
