@@ -19397,17 +19397,18 @@
 "pick": "UMass Lowell -1.5",
 "line": "UMass Lowell -1.5",
 "units": 3.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -3.0,
+"status": "final",
 "time": "1:00 PM",
 "signal": 2.696,
-"final": "",
+"final": "76-69",
 "current": true,
 "away_read": "Underrated so far - FADE (reversion)",
 "home_read": "Misjudged (underrated) - RIDE",
 "bettype": "Spread",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T15:00"
 },
 "cbb|2026-11-29|C Connecticut|Fairfield": {
 "k": "cbb|2026-11-29|C Connecticut|Fairfield",
