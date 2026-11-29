@@ -14056,17 +14056,18 @@
 "pick": "Houston -4.5",
 "line": "Houston -4.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -1.0,
+"status": "final",
 "time": "Sat 9:30 PM",
 "signal": 1.579,
-"final": "",
+"final": "27-30",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Fairly priced",
 "bettype": "Spread",
-"locked_at": "seeded 2026-11-25T21:46"
+"locked_at": "seeded 2026-11-25T21:46",
+"graded_at": "2026-11-29T01:15"
 },
 "nhl|2026-10-17|VAN|TB": {
 "k": "nhl|2026-10-17|VAN|TB",
