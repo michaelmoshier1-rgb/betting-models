@@ -19239,17 +19239,18 @@
 "pick": "MEM +3.5",
 "line": "MEM +3.5",
 "units": 2.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -2.0,
+"status": "final",
 "time": "4:00 PM",
 "signal": 1.975,
-"final": "",
+"final": "103-95",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Misjudged (underrated) - RIDE",
 "bettype": "Spread",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T18:30"
 },
 "nba|2026-11-29|NOP|POR": {
 "k": "nba|2026-11-29|NOP|POR",
