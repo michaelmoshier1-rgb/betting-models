@@ -19063,17 +19063,18 @@
 "pick": "Stonehill +30.5",
 "line": "Notre Dame -30.5",
 "units": 2.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "W",
+"pl": 1.818,
+"status": "final",
 "time": "8:00 PM",
 "signal": -2.017,
-"final": "",
+"final": "51-70",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Underrated so far - FADE (reversion)",
 "bettype": "Spread",
-"locked_at": "2026-11-28T01:00"
+"locked_at": "2026-11-28T01:00",
+"graded_at": "2026-11-28T22:00"
 },
 "cbb|2026-11-28|LMU|UC San Diego": {
 "k": "cbb|2026-11-28|LMU|UC San Diego",
