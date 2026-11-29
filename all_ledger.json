@@ -19188,6 +19188,33 @@
 "home_read": "Underrated so far - FADE (reversion)",
 "bettype": "Spread",
 "locked_at": "2026-11-28T18:30"
+},
+"cfb|2026-12-05|Indiana|UCLA": {
+"k": "cfb|2026-12-05|Indiana|UCLA",
+"side": "away",
+"pick_line": -11.5,
+"price": null,
+"sport": "cfb",
+"date": "2026-12-05",
+"period": "14",
+"period_label": "Week 14 \u00b7 Dec 4\u2013Dec 5",
+"matchup": "Indiana @ UCLA",
+"away": "Indiana",
+"home": "UCLA",
+"pick": "Indiana -11.5",
+"line": "UCLA +11.5",
+"units": 3.0,
+"result": null,
+"pl": 0.0,
+"status": "pre",
+"time": "Sat 8:00 PM",
+"signal": -2.846,
+"final": "",
+"current": false,
+"away_read": "Overrated so far - BUY (reversion)",
+"home_read": "Underrated so far - FADE (reversion)",
+"bettype": "Spread",
+"locked_at": "2026-11-28T23:45"
 }
 }
 }
