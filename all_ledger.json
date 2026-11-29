@@ -13999,17 +13999,18 @@
 "pick": "Pitt -9.5",
 "line": "California +9.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -1.0,
+"status": "final",
 "time": "Sat 7:30 PM",
 "signal": -1.352,
-"final": "",
+"final": "17-41",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Misjudged (overrated) - FADE",
 "bettype": "Spread",
-"locked_at": "seeded 2026-11-25T21:46"
+"locked_at": "seeded 2026-11-25T21:46",
+"graded_at": "2026-11-28T23:15"
 },
 "cfb|2026-11-28|Nevada|UNLV": {
 "k": "cfb|2026-11-28|Nevada|UNLV",
