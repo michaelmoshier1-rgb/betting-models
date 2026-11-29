@@ -19371,17 +19371,18 @@
 "pick": "Dayton +6.5",
 "line": "Dayton +6.5",
 "units": 3.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "W",
+"pl": 2.727,
+"status": "final",
 "time": "1:00 PM",
 "signal": 2.939,
-"final": "",
+"final": "70-78",
 "current": true,
 "away_read": "Underrated so far - FADE (reversion)",
 "home_read": "Overrated so far - BUY (reversion)",
 "bettype": "Spread",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T15:45"
 },
 "cbb|2026-11-29|Radford|UMass Lowell": {
 "k": "cbb|2026-11-29|Radford|UMass Lowell",
