@@ -19117,17 +19117,18 @@
 "pick": "DET -112",
 "line": "NSH -108 / DET -112",
 "units": 2.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -2.0,
+"status": "final",
 "time": "7:00 PM",
 "signal": 1.767,
-"final": "",
+"final": "3-2",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Fairly priced",
 "bettype": "Moneyline",
-"locked_at": "2026-11-28T01:00"
+"locked_at": "2026-11-28T01:00",
+"graded_at": "2026-11-28T21:30"
 },
 "cfb|2026-12-04|Louisiana Tech|GA Southern": {
 "k": "cfb|2026-12-04|Louisiana Tech|GA Southern",
