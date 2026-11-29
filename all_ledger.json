@@ -19839,6 +19839,33 @@
 "home_read": "Fairly priced",
 "bettype": "Moneyline",
 "locked_at": "2026-11-29T01:00"
+},
+"cfb|2026-12-04|N Dakota St|New Mexico": {
+"k": "cfb|2026-12-04|N Dakota St|New Mexico",
+"side": "away",
+"pick_line": 7.5,
+"price": null,
+"sport": "cfb",
+"date": "2026-12-04",
+"period": "14",
+"period_label": "Week 14 \u00b7 Dec 4\u2013Dec 5",
+"matchup": "N Dakota St @ New Mexico",
+"away": "N Dakota St",
+"home": "New Mexico",
+"pick": "N Dakota St +7.5",
+"line": "New Mexico -7.5",
+"units": 2.0,
+"result": null,
+"pl": 0.0,
+"status": "pre",
+"time": "Fri 9:00 PM",
+"signal": -2.09,
+"final": "",
+"current": true,
+"away_read": "Fairly priced",
+"home_read": "Underrated so far - FADE (reversion)",
+"bettype": "Spread",
+"locked_at": "2026-11-29T11:15"
 }
 }
 }
