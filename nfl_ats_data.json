@@ -2561,16 +2561,16 @@
    "week": 12,
    "away": "NO",
    "home": "CIN",
-   "status": "live",
+   "status": "final",
    "home_line": -8.5,
    "open_line": -6.5,
-   "home_margin": null,
+   "home_margin": 10.0,
    "away_score": 9.0,
    "home_score": 19.0,
    "time": "Sun 1:00 PM",
    "tip_iso": "2026-11-29T18:00Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873087"
   },
   "2026-11-29_IND_NYG": {
@@ -2578,16 +2578,16 @@
    "week": 12,
    "away": "NYG",
    "home": "IND",
-   "status": "live",
+   "status": "final",
    "home_line": 3.5,
    "open_line": -2.5,
-   "home_margin": null,
+   "home_margin": -4.0,
    "away_score": 34.0,
    "home_score": 30.0,
    "time": "Sun 1:00 PM",
    "tip_iso": "2026-11-29T18:00Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873088"
   },
   "2026-11-29_MIA_NYJ": {
@@ -2604,7 +2604,7 @@
    "time": "Sun 1:00 PM",
    "tip_iso": "2026-11-29T18:00Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873089"
   },
   "2026-11-29_ATL_MIN": {
@@ -2629,16 +2629,16 @@
    "week": 12,
    "away": "TEN",
    "home": "JAX",
-   "status": "live",
+   "status": "final",
    "home_line": -13.5,
    "open_line": -5.5,
-   "home_margin": null,
+   "home_margin": 17.0,
    "away_score": 20.0,
    "home_score": 37.0,
    "time": "Sun 1:00 PM",
    "tip_iso": "2026-11-29T18:00Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873090"
   },
   "2026-11-29_BAL_HOU": {
@@ -2655,7 +2655,7 @@
    "time": "Sun 1:00 PM",
    "tip_iso": "2026-11-29T18:00Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873085"
   },
   "2026-11-29_LAC_NE": {
@@ -2663,7 +2663,7 @@
    "week": 12,
    "away": "NE",
    "home": "LAC",
-   "status": "pre",
+   "status": "live",
    "home_line": 3.0,
    "open_line": -2.5,
    "home_margin": null,
@@ -2672,7 +2672,7 @@
    "time": "Sun 4:05 PM",
    "tip_iso": "2026-11-29T21:05Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873093"
   },
   "2026-11-29_ARI_WSH": {
@@ -2689,7 +2689,7 @@
    "time": "Sun 4:25 PM",
    "tip_iso": "2026-11-29T21:25Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873092"
   },
   "2026-11-29_SEA_SF": {
@@ -2706,7 +2706,7 @@
    "time": "Sun 4:25 PM",
    "tip_iso": "2026-11-29T21:25Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873091"
   },
   "2026-11-29_CLE_LV": {
@@ -2723,7 +2723,7 @@
    "time": "Sun 8:20 PM",
    "tip_iso": "2026-11-30T01:20Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873086"
   },
   "2026-11-30_CAR_TB": {
@@ -2740,7 +2740,7 @@
    "time": "Mon 8:15 PM",
    "tip_iso": "2026-12-01T01:15Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873094"
   },
   "2026-12-03_KC_LAR": {
@@ -2757,7 +2757,7 @@
    "time": "Thu 8:15 PM",
    "tip_iso": "2026-12-04T01:15Z",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401873096"
   },
   "2026-12-06_ATL_DET": {
