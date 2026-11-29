@@ -13944,17 +13944,18 @@
 "pick": "Vanderbilt +13.5",
 "line": "Vanderbilt +13.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -1.0,
+"status": "final",
 "time": "Sat 7:00 PM",
 "signal": 1.613,
-"final": "",
+"final": "26-12",
 "current": true,
 "away_read": "Underrated so far - FADE (reversion)",
 "home_read": "Fairly priced",
 "bettype": "Spread",
-"locked_at": "seeded 2026-11-25T21:46"
+"locked_at": "seeded 2026-11-25T21:46",
+"graded_at": "2026-11-28T22:45"
 },
 "cfb|2026-11-28|Auburn|Alabama": {
 "k": "cfb|2026-11-28|Auburn|Alabama",
