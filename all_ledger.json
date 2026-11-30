@@ -19802,17 +19802,18 @@
 "pick": "Incarnate Word +32.5",
 "line": "Grand Canyon -32.5",
 "units": 1.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "W",
+"pl": 0.909,
+"status": "final",
 "time": "8:00 PM",
 "signal": -1.347,
-"final": "",
+"final": "71-91",
 "current": true,
 "away_read": "Overrated so far - BUY (reversion)",
 "home_read": "Fairly priced",
 "bettype": "Spread",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T22:15"
 },
 "cfb|2026-12-05|Texas|Georgia": {
 "k": "cfb|2026-12-05|Texas|Georgia",
