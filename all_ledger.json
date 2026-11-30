@@ -19854,17 +19854,18 @@
 "pick": "VAN +240",
 "line": "VAN +240 / BOS -298",
 "units": 2.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "L",
+"pl": -2.0,
+"status": "final",
 "time": "5:00 PM",
 "signal": -2.086,
-"final": "",
+"final": "3-4 OT",
 "current": true,
 "away_read": "Overrated so far - BUY (reversion)",
 "home_read": "Fairly priced",
 "bettype": "Moneyline",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T20:00"
 },
 "cfb|2026-12-04|N Dakota St|New Mexico": {
 "k": "cfb|2026-12-04|N Dakota St|New Mexico",
