@@ -4220,7 +4220,7 @@
    "home_score": 50.0,
    "time": "8:30 PM",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401910059",
    "tip_iso": "2026-11-30T01:30Z"
   },
@@ -4232,11 +4232,11 @@
    "home_line": 9.5,
    "open_line": 7.5,
    "home_margin": null,
-   "away_score": 19.0,
-   "home_score": 18.0,
+   "away_score": 33.0,
+   "home_score": 29.0,
    "time": "9:00 PM",
    "neutral": false,
-   "src": "ESPN/Draft Kings",
+   "src": "ESPN/DraftKings",
    "espn_id": "401910060",
    "tip_iso": "2026-11-30T02:00Z"
   }
