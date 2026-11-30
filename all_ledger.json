@@ -19270,17 +19270,18 @@
 "pick": "NOP +10.5",
 "line": "POR -10.5",
 "units": 2.0,
-"result": null,
-"pl": 0.0,
-"status": "live",
+"result": "W",
+"pl": 1.818,
+"status": "final",
 "time": "6:00 PM",
 "signal": -2.124,
-"final": "",
+"final": "109-112",
 "current": true,
 "away_read": "Fairly priced",
 "home_read": "Underrated so far - FADE (reversion)",
 "bettype": "Spread",
-"locked_at": "2026-11-29T01:00"
+"locked_at": "2026-11-29T01:00",
+"graded_at": "2026-11-29T21:00"
 },
 "nba|2026-11-29|ORL|DET": {
 "k": "nba|2026-11-29|ORL|DET",
